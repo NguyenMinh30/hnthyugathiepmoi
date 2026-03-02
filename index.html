@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thiệp Mời Xanh Tím Sang Trọng</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Montserrat:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        /* --- 1. Background toàn trang: Gradient Xanh Tím --- */
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            /* Hiệu ứng chuyển màu chiều sâu */
+            background: radial-gradient(circle, #2e1a47 0%, #1a1a2e 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* --- 2. Container tấm thiệp --- */
+        .invitation-card {
+            background-color: #ffffff;
+            /* Nền trắng để chữ rõ ràng, hoặc có thể đổi sang xanh rất nhạt */
+            width: 100%;
+            max-width: 600px;
+            padding: 50px;
+            border-radius: 5px;
+            /* Góc vuông nhẹ tạo sự hiện đại */
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+            text-align: center;
+            position: relative;
+            /* Viền màu xanh tím đậm */
+            border: 2px solid #4b0082;
+            outline: 10px solid rgba(75, 0, 130, 0.1);
+            /* Lớp viền phụ bên ngoài */
+            box-sizing: border-box;
+        }
+
+        /* --- 3. Họa tiết 4 góc màu Bạc/Xanh Tím --- */
+        .corner {
+            position: absolute;
+            width: 70px;
+            height: 70px;
+            background-repeat: no-repeat;
+            background-size: contain;
+            /* Họa tiết SVG màu tím đậm */
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M0 0 L30 0 L0 30 Z M10 10 L40 10 L10 40 Z" fill="%234b0082"/></svg>');
+        }
+
+        .corner-top-left {
+            top: 10px;
+            left: 10px;
+        }
+
+        .corner-top-right {
+            top: 10px;
+            right: 10px;
+            transform: rotate(90deg);
+        }
+
+        .corner-bottom-left {
+            bottom: 10px;
+            left: 10px;
+            transform: rotate(-90deg);
+        }
+
+        .corner-bottom-right {
+            bottom: 10px;
+            right: 10px;
+            transform: rotate(180deg);
+        }
+
+        /* --- 4. Nội dung thiệp --- */
+
+        .decorative-icon {
+            font-size: 2.5em;
+            color: #6a5acd;
+            /* Màu Slate Blue */
+            margin-bottom: 15px;
+        }
+
+        .title {
+            font-size: 2.8em;
+            color: #4b0082;
+            /* Indigo (Xanh tím đậm) */
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.8em;
+            color: #6a5acd;
+            margin: 10px 0 30px 0;
+        }
+
+        .content {
+            font-size: 1.1em;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        .guest-name {
+            display: block;
+            font-size: 1.5em;
+            color: #4b0082;
+            margin: 15px 0;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        /* Khu vực chi tiết thời gian/địa điểm */
+        .details-box {
+            background-color: #f8f4ff;
+            /* Tím cực nhạt */
+            padding: 20px;
+            border-radius: 10px;
+            margin: 30px 0;
+            border: 1px dashed #6a5acd;
+        }
+
+        .date-time {
+            font-size: 1.2em;
+            color: #4b0082;
+            font-weight: bold;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .location {
+            color: #555;
+            font-style: italic;
+        }
+
+        .closing {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2em;
+            color: #4b0082;
+            margin-top: 30px;
+        }
+
+        .rsvp {
+            font-size: 0.85em;
+            color: #888;
+            margin-top: 25px;
+            border-top: 1px solid #eee;
+            padding-top: 15px;
+        }
+
+        /* Hiệu ứng lấp lánh nhẹ cho tiêu đề */
+        .title:hover {
+            text-shadow: 0 0 10px rgba(106, 90, 205, 0.5);
+            transition: 0.3s;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="invitation-card">
+        <div class="corner corner-top-left"></div>
+        <div class="corner corner-top-right"></div>
+        <div class="corner corner-bottom-left"></div>
+        <div class="corner corner-bottom-right"></div>
+
+        <div class="decorative-icon"></div>
+
+        <h1 class="title">THIỆP MỜI THAM DỰ HỘI LÀNG</h1>
+        <p class="subtitle">Trân trọng kính mời</p>
+
+        <div class="content">
+            Nhân dịp làng mình tổ chức Hội Làng năm nay, mình trân trọng mời bạn thu xếp thời gian về tham dự và chung
+            vui.
+            <span class="guest-name"></span>
+            Đây là dịp để mọi người gặp gỡ, trò chuyện và cùng tham gia các hoạt động truyền thống ý nghĩa. Mình rất
+            mong có sự hiện diện của bạn để buổi hội thêm phần vui vẻ và trọn vẹn.
+        </div>
+
+        <div class="details-box">
+            <span class="date-time">16:00-18:00| THỨ BA, 03.03.2026</span>
+            <span class="location">[Thôn Bến Trung, xã Phúc Thịnh, Thành Phố Hà Nội.]</span>
+        </div>
+
+        <p class="closing">Chân thành cảm ơn!</p>
+
+        <div class="rsvp">
+            <p>Cảm ơn vì bạn đã dành thời gian. Hẹn gặp bạn trong ngày hội.</p>
+            <p>Nguyễn Minh (HNT Hyuga)</p>
+        </div>
+    </div>
+
+</body>
+
+</html>
